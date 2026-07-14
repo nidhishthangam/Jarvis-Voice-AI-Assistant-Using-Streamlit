@@ -1,0 +1,6 @@
+streamlit>=1.36
+SpeechRecognition>=3.10
+gTTS>=2.5
+python-dotenv>=1.0
+openai>=1.30
+google-genai>=0.3
